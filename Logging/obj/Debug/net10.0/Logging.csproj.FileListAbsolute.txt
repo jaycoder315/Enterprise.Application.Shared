@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Logging\bin\Debug\net10.0\Logging.deps.json
+D:\Projects\Enterprise.Application.Shared\Logging\bin\Debug\net10.0\Logging.dll
+D:\Projects\Enterprise.Application.Shared\Logging\bin\Debug\net10.0\Logging.pdb
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.dll
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\refint\Logging.dll
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\Logging.pdb
+D:\Projects\Enterprise.Application.Shared\Logging\obj\Debug\net10.0\ref\Logging.dll

@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\KeyVault\bin\Debug\net10.0\KeyVault.deps.json
+D:\Projects\Enterprise.Application.Shared\KeyVault\bin\Debug\net10.0\KeyVault.dll
+D:\Projects\Enterprise.Application.Shared\KeyVault\bin\Debug\net10.0\KeyVault.pdb
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.dll
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\refint\KeyVault.dll
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\KeyVault.pdb
+D:\Projects\Enterprise.Application.Shared\KeyVault\obj\Debug\net10.0\ref\KeyVault.dll

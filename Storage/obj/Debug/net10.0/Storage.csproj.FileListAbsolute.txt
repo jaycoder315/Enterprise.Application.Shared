@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Storage\bin\Debug\net10.0\Storage.deps.json
+D:\Projects\Enterprise.Application.Shared\Storage\bin\Debug\net10.0\Storage.dll
+D:\Projects\Enterprise.Application.Shared\Storage\bin\Debug\net10.0\Storage.pdb
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.dll
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\refint\Storage.dll
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\Storage.pdb
+D:\Projects\Enterprise.Application.Shared\Storage\obj\Debug\net10.0\ref\Storage.dll

@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Email\bin\Debug\net10.0\Email.deps.json
+D:\Projects\Enterprise.Application.Shared\Email\bin\Debug\net10.0\Email.dll
+D:\Projects\Enterprise.Application.Shared\Email\bin\Debug\net10.0\Email.pdb
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.dll
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\refint\Email.dll
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\Email.pdb
+D:\Projects\Enterprise.Application.Shared\Email\obj\Debug\net10.0\ref\Email.dll

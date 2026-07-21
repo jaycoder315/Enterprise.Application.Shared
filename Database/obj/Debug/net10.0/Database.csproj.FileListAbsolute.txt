@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Database\bin\Debug\net10.0\Database.deps.json
+D:\Projects\Enterprise.Application.Shared\Database\bin\Debug\net10.0\Database.dll
+D:\Projects\Enterprise.Application.Shared\Database\bin\Debug\net10.0\Database.pdb
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.dll
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\refint\Database.dll
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\Database.pdb
+D:\Projects\Enterprise.Application.Shared\Database\obj\Debug\net10.0\ref\Database.dll

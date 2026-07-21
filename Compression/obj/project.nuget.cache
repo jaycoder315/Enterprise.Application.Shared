@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "athqyVkFwmY=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\Enterprise.Application.Shared\\Compression\\Compression.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

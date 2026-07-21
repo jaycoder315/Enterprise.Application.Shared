@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Compression\bin\Debug\net10.0\Compression.deps.json
+D:\Projects\Enterprise.Application.Shared\Compression\bin\Debug\net10.0\Compression.dll
+D:\Projects\Enterprise.Application.Shared\Compression\bin\Debug\net10.0\Compression.pdb
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.dll
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\refint\Compression.dll
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\Compression.pdb
+D:\Projects\Enterprise.Application.Shared\Compression\obj\Debug\net10.0\ref\Compression.dll

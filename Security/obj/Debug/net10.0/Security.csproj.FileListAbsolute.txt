@@ -1,0 +1,13 @@
+D:\Projects\Enterprise.Application.Shared\Security\bin\Debug\net10.0\Security.deps.json
+D:\Projects\Enterprise.Application.Shared\Security\bin\Debug\net10.0\Security.dll
+D:\Projects\Enterprise.Application.Shared\Security\bin\Debug\net10.0\Security.pdb
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.csproj.AssemblyReference.cache
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.AssemblyInfoInputs.cache
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.AssemblyInfo.cs
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.csproj.CoreCompileInputs.cache
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.sourcelink.json
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.dll
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\refint\Security.dll
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\Security.pdb
+D:\Projects\Enterprise.Application.Shared\Security\obj\Debug\net10.0\ref\Security.dll
